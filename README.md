@@ -71,4 +71,4 @@ Type: ansible -i hosts.ini servers -m ping
 
 Press Enter.
 
-If you see "ping": "pong" in green text, you have successfully set up Ansible!
+If you see "ping": "pong" in green text, you have successfully set up Ansible!```
