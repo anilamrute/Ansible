@@ -1,0 +1,6 @@
+---
+- name: Install Docker on servers
+  hosts: servers
+  become: true
+  role:
+    - docker

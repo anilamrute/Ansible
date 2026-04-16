@@ -1,0 +1,5 @@
+- name: install docker with role
+  hosts: servers
+  become: yes
+  roles:
+    - docker

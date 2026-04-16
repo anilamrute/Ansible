@@ -1,0 +1,16 @@
+- name: Install Packages 
+  hosts: servers
+  become: true
+  tasks:
+    - name: install packages using loops
+      apt:
+        name: "{{ item }}"
+        state: present
+      when: ansible_distribution == "Ubuntu" 
+      loop:
+        - nginx
+        - git
+        - curl
+        - tree
+
+

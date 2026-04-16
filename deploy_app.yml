@@ -1,0 +1,16 @@
+- name: Deploy app
+  hosts: servers
+  become: true
+  tasks:
+     - name: Copy index.html to server
+       copy:
+        src: ./index.html          # your local file
+        dest: /var/www/html/index.html   # nginx web root
+        owner: www-data
+        group: www-data
+        mode: '0644'
+
+     - name: Restart nginx
+       service: 
+        name: nginx
+        state: restarted     
